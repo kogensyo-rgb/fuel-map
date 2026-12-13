@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "currency": "JPY",
   "unit": "L",
   "source": "daily-estimate",
   "note": "自動生成の推定価格です。実価格データソース接続後はこの生成処理を置き換えてください。",
-  "salt": "2026-12-12-3223395551",
+  "salt": "2026-12-13-3206617932",
   "baselines": {
-    "regular": 167,
-    "premium": 182,
-    "diesel": 153
+    "regular": 168,
+    "premium": 181,
+    "diesel": 151
   }
 }
